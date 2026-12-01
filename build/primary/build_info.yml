@@ -1,0 +1,51 @@
+cmake:
+  application:
+    configuration-dir: 'D:/User/user/Documents/Zephyr'
+    source-dir: 'D:/User/user/Documents/Zephyr'
+  board:
+    name: 'esp32_devkitc'
+    path:
+     - 'C:/zephyrproject/deps/zephyr/boards/espressif/esp32_devkitc'
+    qualifiers: 'esp32/procpu'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - 'C:/zephyrproject/deps/zephyr/dts/bindings'
+    files:
+     - 'C:/zephyrproject/deps/zephyr/boards/espressif/esp32_devkitc/esp32_devkitc_procpu.dts'
+     - 'D:/User/user/Documents/Zephyr/app.overlay'
+    include-dirs:
+     - 'C:/zephyrproject/deps/zephyr/include'
+     - 'C:/zephyrproject/deps/zephyr/include/zephyr'
+     - 'C:/zephyrproject/deps/zephyr/dts/common'
+     - 'C:/zephyrproject/deps/zephyr/dts/vendor'
+     - 'C:/zephyrproject/deps/zephyr/dts/tricore'
+     - 'C:/zephyrproject/deps/zephyr/dts/rx'
+     - 'C:/zephyrproject/deps/zephyr/dts/x86'
+     - 'C:/zephyrproject/deps/zephyr/dts/xtensa'
+     - 'C:/zephyrproject/deps/zephyr/dts/sparc'
+     - 'C:/zephyrproject/deps/zephyr/dts/riscv'
+     - 'C:/zephyrproject/deps/zephyr/dts/posix'
+     - 'C:/zephyrproject/deps/zephyr/dts/arm64'
+     - 'C:/zephyrproject/deps/zephyr/dts/arm'
+     - 'C:/zephyrproject/deps/zephyr/dts/arc'
+     - 'C:/zephyrproject/deps/zephyr/dts'
+    user-files:
+     - 'D:/User/user/Documents/Zephyr/app.overlay'
+  kconfig:
+    files:
+     - 'C:/zephyrproject/deps/zephyr/boards/espressif/esp32_devkitc/esp32_devkitc_procpu_defconfig'
+     - 'D:/User/user/Documents/Zephyr/prj.conf'
+    user-files:
+     - 'D:/User/user/Documents/Zephyr/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'C:/Users/user/zephyr-sdk-1.0.1'
+  zephyr:
+    version: '4.5.0'
+    zephyr-base: 'C:/zephyrproject/deps/zephyr'
+version: '0.1.0'
+west:
+  command: 'C:\Users\user\.zinstaller\.venv\Scripts\west build --pristine always --cmake --board esp32_devkitc/esp32/procpu --build-dir d:\User\user\Documents\Zephyr\build\primary --source-dir d:\User\user\Documents\Zephyr'
+  topdir: 'c:\zephyrproject'
+  version: '1.5.0'

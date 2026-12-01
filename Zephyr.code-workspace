@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../wrk stf/Zephyr"
+		},
+		{
+			"name": "zephyrproject",
+			"path": "C:/zephyrproject"
+		},
+		{
+			"name": "Zephyr",
+			"path": "."
+		}
+	],
+	"settings": {
+		"terminal.integrated.stickyScroll.enabled": false
+	}
+}

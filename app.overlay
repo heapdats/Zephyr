@@ -1,0 +1,10 @@
+&i2c0 {
+    status = "okay";
+    clock-frequency = <100000>;
+
+    aht20: aht20@38 {
+        compatible = "aosong,aht20";
+        reg = <0x38>;
+        status = "okay";
+    };
+};
